@@ -1,4 +1,4 @@
-# Hi, I'm Abdullah 👋
+# Hi, I'm Abdullah 
 
 Computer Science student from Egypt, building practical web apps and tools
 while studying. I like clean Arabic-first interfaces, mobile-first design,
